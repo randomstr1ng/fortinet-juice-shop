@@ -1,0 +1,28 @@
+services:
+  juice-shop:
+    environment:
+      - NODE_ENV=fortinet_config
+    volumes:
+      - ./fortinet_config.yaml:/juice-shop/config/fortinet_config.yaml
+      - ./images/ftnt_favicon.ico:/juice-shop/frontend/dist/frontend/assets/public/ftnt_favicon.ico
+      - ./images/ftnt_logo.png:/juice-shop/frontend/dist/frontend/assets/public/images/ftnt_logo.png
+      - ./images/ai_smoothie.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/ai_smoothie.png
+      - ./images/cfd_bottle.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/cfd_bottle.png
+      - ./images/forriberry.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/forriberry.png
+      - ./images/forti_hoodie.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/forti_hoodie.png
+      - ./images/forticloud_lemonade.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/forticloud_lemonade.png
+      - ./images/fortijuice.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/fortijuice.png
+      - ./images/fortimug.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/fortimug.png
+      - ./images/fortistickers.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/fortistickers.png
+      - ./images/ir_shot.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/ir_shot.png
+      - ./images/legacy_pack.png:/juice-shop/frontend/dist/frontend/assets/public/images/products/legacy_pack.png
+    ports:
+      - 3000:3000
+    container_name: juice-shop
+    image: bkimminich/juice-shop
+    restart: unless-stopped
+    networks:
+      - demo
+networks:
+  demo:
+    driver: bridge

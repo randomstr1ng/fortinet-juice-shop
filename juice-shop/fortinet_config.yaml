@@ -1,0 +1,263 @@
+server:
+  port: 3000
+  basePath: ''
+application:
+  domain: shop.forticloudcse.com
+  name: 'Fortinet Juice Shop'
+  logo: ftnt_logo.png
+  favicon: ftnt_favicon.ico
+  theme: blue-lightblue # Options: bluegrey-lightgreen blue-lightblue deeppurple-amber indigo-pink pink-bluegrey purple-green deeporange-indigo
+  showVersionNumber: false
+  showGitHubLinks: false
+  localBackupEnabled: true
+  numberOfRandomFakeUsers: 10
+  altcoinName: FortiCoin
+  privacyContactEmail: donotreply@owasp-juice.shop
+  customMetricsPrefix: juiceshop
+  chatBot:
+    name: 'Juicy'
+    greeting: "Nice to meet you <customer-name>, I'm <bot-name>"
+    trainingData: 'botDefaultTrainingData.json'
+    defaultResponse: "Sorry I couldn't understand what you were trying to say"
+    avatar: 'JuicyChatBot.png'
+  social:
+    twitterUrl: 'https://twitter.com/owasp_juiceshop'
+    facebookUrl: 'https://www.facebook.com/owasp.juiceshop'
+    slackUrl: 'https://owasp.org/slack/invite'
+    redditUrl: 'https://www.reddit.com/r/owasp_juiceshop'
+    pressKitUrl: 'https://github.com/OWASP/owasp-swag/tree/master/projects/juice-shop'
+    questionnaireUrl: ~
+  recyclePage:
+    topProductImage: fruit_press.jpg
+    bottomProductImage: apple_pressings.jpg
+  welcomeBanner:
+    showOnFirstStart: false
+    title: 'Welcome to Cloud Field Day Juice Shop!'
+    message: "<p>Being a web application with a vast number of intended security vulnerabilities, the <strong>OWASP Juice Shop</strong> is supposed to be the opposite of a best practice or template application for web developers: It is an awareness, training, demonstration and exercise tool for security risks in modern web applications. The <strong>OWASP Juice Shop</strong> is an open-source project hosted by the non-profit <a href='https://owasp.org' target='_blank'>Open Web Application Security Project (OWASP)</a> and is developed and maintained by volunteers. Check out the link below for more information and documentation on the project.</p><h1><a href='https://owasp-juice.shop' target='_blank'>https://owasp-juice.shop</a></h1>"
+  cookieConsent:
+    message: 'This website uses fruit cookies to ensure you get the juiciest tracking experience.'
+    dismissText: 'Me want it!'
+    linkText: 'But me wait!'
+    linkUrl: 'https://www.youtube.com/watch?v=9PnbKL3wuH4'
+  securityTxt:
+    contact: 'mailto:donotreply@owasp-juice.shop'
+    encryption: 'https://keybase.io/bkimminich/pgp_keys.asc?fingerprint=19c01cb7157e4645e9e2c863062a85a8cbfbdcda'
+    acknowledgements: '/#/score-board'
+  promotion:
+    video: owasp_promo.mp4
+    subtitles: owasp_promo.vtt
+  easterEggPlanet:
+    name: Orangeuze
+    overlayMap: orangemap2k.jpg
+  googleOauth:
+    clientId: '1005568560502-6hm16lef8oh46hr2d98vf2ohlnj4nfhq.apps.googleusercontent.com'
+    authorizedRedirects:
+      - { uri: 'https://demo.owasp-juice.shop' }
+      - { uri: 'http://demo.owasp-juice.shop' }
+      - { uri: 'https://juice-shop.herokuapp.com' }
+      - { uri: 'http://juice-shop.herokuapp.com' }
+      - { uri: 'https://preview.owasp-juice.shop' }
+      - { uri: 'http://preview.owasp-juice.shop' }
+      - { uri: 'https://juice-shop-staging.herokuapp.com' }
+      - { uri: 'http://juice-shop-staging.herokuapp.com' }
+      - { uri: 'http://juice-shop.wtf' }
+      - { uri: 'http://localhost:3000', proxy: 'http://local3000.owasp-juice.shop' }
+      - { uri: 'http://127.0.0.1:3000', proxy: 'http://local3000.owasp-juice.shop' }
+      - { uri: 'http://localhost:4200', proxy: 'http://local4200.owasp-juice.shop' }
+      - { uri: 'http://127.0.0.1:4200', proxy: 'http://local4200.owasp-juice.shop' }
+      - { uri: 'http://192.168.99.100:3000', proxy: 'http://localmac.owasp-juice.shop' }
+      - { uri: 'http://penguin.termina.linux.test:3000', proxy: 'http://localchromeos.owasp-juice.shop' }
+      - { uri: 'shop.forticloudcse.com' }
+      - { uri: 'juicy.forticloudcse.com' }
+challenges:
+  showSolvedNotifications: false
+  showHints: false
+  showMitigations: false
+  codingChallengesEnabled: never # Options: never  solved  always
+  restrictToTutorialsFirst: false
+  overwriteUrlForProductTamperingChallenge: 'https://owasp.slack.com'
+  xssBonusPayload: '<iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/771984076&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe>'
+  showFeedbackButtons: false
+hackingInstructor:
+  isEnabled: false
+  avatarImage: JuicyBot_MedicalMask.png
+products:
+  -
+    name: 'Secure Juice Hoodie'
+    description: 'Black hoodie with the “Secure What Runs the Cloud” print and a subtle Forti weave pattern. Ideal for demos, breaches, and cold data centers.'
+    price: 49.99
+    image: forti_hoodie.png
+    reviews:
+      - { text: 'Mr. Robot just DM’d for a collab.', author: bender }
+
+  -
+    name: 'FortiField Day Sticker Pack'
+    description: 'Cheeky, nerdy, and slightly over-engineered stickers for your laptop, rack, or next hackathon. Includes “FortiJuice Certified”, “AI Immunity”, and “Trust No Prompt”.'
+    price: 9.99
+    image: fortistickers.png
+    reviews:
+      - { text: 'The “Protect the Crown Jewels” one is legendary.', author: uvogin }
+
+  -
+    name: 'FortiJuice Mug'
+    description: 'Ceramic mug that keeps your SOC alert while keeping your coffee warm. Printed with “Intelligent Threats Need Intelligent Defense.”'
+    price: 19.99
+    image: fortimug.png
+    reviews:
+      - { text: 'It’s not just coffee — it’s cyber resilience.', author: admin }
+
+  -
+    name: 'Cloud Field Day Limited Edition Bottle'
+    description: 'Special 2025 Cloud Field Day commemorative bottle with holographic Fortinet shield label. A collector’s item from the legendary FortiJuice launch.'
+    price: 29.99
+    quantity: 25
+    image: cfd_bottle.png
+    reviews:
+      - { text: 'Tastes like victory and VLAN segmentation.', author: bender }
+
+  -
+    name: 'FortiIR “Incident Response” Energy Shot (50ml)'
+    description: 'Instantly restores focus after long nights in the SOC. Warning: may trigger proactive threat hunting.'
+    price: 4.99
+    image: ir_shot.png
+    reviews:
+      - { text: 'Better than Red Bull — and logs everything.', author: jim }
+
+  -
+    name: 'FortiJuice Shop Legacy Pack'
+    description: 'An archival tribute to the original OWASP Juice Shop — now fortified with Fortinet’s Zero Trust flavor. Includes digital download and nostalgia.'
+    price: 9.99
+    image: legacy_pack.png
+    reviews:
+      - { text: 'The beginning of all insecure things.', author: bjoern }
+
+  -
+    name: 'FortiCloud Lemonade'
+    description: 'Tangy and bright — with an extra squeeze of CNAPP goodness. For when your day needs more visibility.'
+    price: 2.99
+    deluxePrice: 1.99
+    image: forticloud_lemonade.png
+    reviews:
+      - { text: 'ZTNA never tasted this good.', author: bender }
+  -
+    name: 'AI Defense Smoothie'
+    description: 'A green smoothie enriched with machine-learning antioxidants. Detects threats while detoxing your system.'
+    price: 3.99
+    image: ai_smoothie.png
+    reviews:
+      - { text: 'Feeling protected *and* healthy.', author: uvogin }
+  -
+    name: 'FortiJuice Cloud Edition (1000ml)'
+    price: 2.49
+    deluxePrice: 1.49
+    limitPerUser: 5
+    description: 'Infused with Zero Trust and electrolytes. Pairs well with any secure cloud workload.'
+    image: fortijuice.png
+    reviews:
+      - { text: 'Now *this* is intelligent hydration.', author: admin }
+      - { text: 'Tastes like SASE!', author: bender }
+  -
+    name: 'Apple Juice (1000ml)'
+    price: 1.99
+    deluxePrice: 0.99
+    limitPerUser: 5
+    description: 'The all-time classic.'
+    image: apple_juice.jpg
+    reviews:
+      - { text: 'One of my favorites!', author: admin }
+  -
+    name: 'FortiBerry Blast (500ml)'
+    description: 'A raspberry juice brewed in the FortiLab — with hints of Pi and AI-infused freshness.'
+    price: 4.99
+    image: forriberry.png
+    reviews:
+      - { text: 'Sweet, tangy, and securely encrypted!', author: jim }
+  -
+    name: 'Orange Juice (1000ml)'
+    description: 'Made from oranges hand-picked by Uncle Dittmeyer.'
+    price: 2.99
+    deluxePrice: 2.49
+    image: orange_juice.jpg
+    urlForProductTamperingChallenge: 'https://www.owasp.org/index.php/O-Saft'
+    reviews:
+      - { text: 'y0ur f1r3wall needs m0r3 musc13', author: uvogin }
+  -
+    name: 'Eggfruit Juice (500ml)'
+    description: 'Now with even more exotic flavour.'
+    price: 8.99
+    image: eggfruit_juice.jpg
+    reviews:
+      - { text: 'I bought it, would buy again. 5/7', author: admin }
+  -
+    name: 'Raspberry Juice (1000ml)'
+    description: 'Made from blended Raspberry Pi, water and sugar.'
+    price: 4.99
+    image: raspberry_juice.jpg
+  -
+    name: 'Lemon Juice (500ml)'
+    description: 'Sour but full of vitamins.'
+    price: 2.99
+    deluxePrice: 1.99
+    limitPerUser: 5
+    image: lemon_juice.jpg
+    fileForRetrieveBlueprintChallenge: JuiceShop.stl # ...to blueprint file type
+    exifForBlueprintChallenge:
+      - OpenSCAD
+  -
+    name: 'Banana Juice (1000ml)'
+    description: 'Monkeys love it the most.'
+    price: 1.99
+    image: banana_juice.jpg
+    reviews:
+      - { text: 'Fry liked it too.', author: bender }
+  -
+    name: 'Christmas Super-Surprise-Box (2014 Edition)'
+    description: 'Contains a random selection of 10 bottles (each 500ml) of our tastiest juices and an extra fan shirt for an unbeatable price!'
+    price: 29.99
+    image: undefined.jpg
+    useForChristmasSpecialChallenge: true
+  -
+    name: 'Rippertuer Special Juice'
+    description: 'Contains a magical collection of the rarest fruits gathered from all around the world, like Cherymoya Annona cherimola, Jabuticaba Myrciaria cauliflora, Bael Aegle marmelos... and others, at an unbelievable price! <br/><span style="color:red;">This item has been made unavailable because of lack of safety standards.</span>'
+    price: 16.99
+    image: undefined.jpg
+    keywordsForPastebinDataLeakChallenge:
+      - hueteroneel
+      - eurogium edule
+  -
+    name: 'Strawberry Juice (500ml)'
+    description: 'Sweet & tasty!'
+    price: 3.99
+    image: strawberry_juice.jpeg
+  -
+    name: 'Carrot Juice (1000ml)'
+    description: 'As the old German saying goes: "Carrots are good for the eyes. Or has anyone ever seen a rabbit with glasses?"'
+    price: 2.99
+    image: carrot_juice.jpeg
+    reviews:
+      - { text: '0 st4rs f0r 7h3 h0rr1bl3 s3cur17y', author: uvogin }
+  
+ 
+memories:
+  -
+    image: 'magn(et)ificent!-1571814229653.jpg'
+    caption: 'Magn(et)ificent!'
+    user: bjoernGoogle
+  -
+    image: 'my-rare-collectors-item!-[̲̅$̲̅(̲̅-͡°-͜ʖ-͡°̲̅)̲̅$̲̅]-1572603645543.jpg'
+    caption: 'My rare collectors item! [̲̅$̲̅(̲̅ ͡° ͜ʖ ͡°̲̅)̲̅$̲̅]'
+    user: bjoernGoogle
+  -
+    image: 'favorite-hiking-place.png' 
+    caption: 'I love going hiking here...'
+    geoStalkingMetaSecurityQuestion: 14
+    geoStalkingMetaSecurityAnswer: 'Daniel Boone National Forest'
+  -
+    image: 'IMG_4253.jpg'
+    caption: 'My old workplace...'
+    geoStalkingVisualSecurityQuestion: 10
+    geoStalkingVisualSecurityAnswer: 'ITsec'
+ctf:
+  showFlagsInNotifications: false
+  showCountryDetailsInNotifications: none # Options: none  name  flag  both
+  countryMapping: ~
